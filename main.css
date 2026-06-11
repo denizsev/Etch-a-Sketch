@@ -21,3 +21,15 @@
     background-color: red;
     border: 1px solid black;
 }
+
+.painted {
+    background-color: blue;
+}
+
+.btn {
+    margin: 24px 24px;
+    width: 80px;
+    height: 25px;
+    color: green;
+    background-color: aqua;
+}
