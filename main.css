@@ -129,3 +129,29 @@ body {
 @media (prefers-reduced-motion: reduce) {
     .shake { animation: none; }
 }
+
+/* the screen holds the grid and a hint that fades out after the first stroke */
+.screen {
+    position: relative;
+}
+
+.hint {
+    position: absolute;
+    left: 50%;
+    bottom: 12px;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: calc(100% - 24px);
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(20, 20, 20, 0.72);
+    color: #fff;
+    font-size: 0.82rem;
+    text-align: center;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+.hint.is-hidden {
+    opacity: 0;
+}
