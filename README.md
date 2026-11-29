@@ -4,6 +4,8 @@ A sketch pad in the browser: move the mouse (or drag a finger) over the grid to 
 
 **[Open the live app →](https://denizsev.github.io/Etch-a-Sketch/)**
 
+![Etch-a-Sketch demo](docs/demo.gif)
+
 ## Features
 
 - Grid from 1 × 1 to 100 × 100 with a slider; starts at 16 × 16
