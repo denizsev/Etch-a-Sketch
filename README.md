@@ -1,5 +1,7 @@
 # Etch-a-Sketch
 
+[![CI](https://github.com/denizsev/Etch-a-Sketch/actions/workflows/ci.yml/badge.svg)](https://github.com/denizsev/Etch-a-Sketch/actions/workflows/ci.yml)
+
 A sketch pad in the browser: move the mouse (or drag a finger) over the grid to draw.
 
 **[Open the live app →](https://denizsev.github.io/Etch-a-Sketch/)**
